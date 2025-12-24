@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambientes virtuais / Conda
+.env
+.venv
+venv/
+env/
+*.conda
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs gerados automaticamente
+outputs/data/*
+outputs/plots/*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
